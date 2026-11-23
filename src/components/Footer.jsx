@@ -122,6 +122,13 @@ const Footer = () => {
                       <i className="fa-brands fa-youtube"></i>
                     </a>
 
+                    <a
+                      href="https://www.instagram.com/"
+                      aria-label="YouTube"
+                    >
+                      <i className="fa-brands fa-instagram"></i>
+                    </a>
+
                 
 
                   </div>
