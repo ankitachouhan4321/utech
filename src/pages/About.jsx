@@ -1,8 +1,10 @@
 import React from 'react'
+import Breadcrumb from '../components/Breadcrumb'
 
 const About = () => {
   return (
     <>
+      <Breadcrumb title="About Us"/>
       {/* about-sec start */}
 
       <section className="uh-about-section">

@@ -111,7 +111,7 @@ const Navbar = () => {
                             </li>
 
                             <li className="nav-item">
-                                <NavLink className="nav-link" to="/">
+                                <NavLink className="nav-link" to="/about">
                                     About Us
                                 </NavLink>
                             </li>
