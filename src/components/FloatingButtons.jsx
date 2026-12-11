@@ -69,19 +69,6 @@ const FloatingButtons = () => {
       {/* RIGHT SIDE CONTACT BUTTONS */}
       <div className="uh-floating-contact">
 
-        {/* BACK TO TOP */}
-        <button
-          type="button"
-          className="uh-float-btn uh-back-top"
-          onClick={scrollToTop}
-          aria-label="Back to top"
-          title="Back to Top"
-        >
-          <i className="fa-solid fa-arrow-up"></i>
-          <span className="uh-float-tooltip">
-            Back to Top
-          </span>
-        </button>
 
         {/* WHATSAPP */}
         {whatsappNumber && (
@@ -114,6 +101,20 @@ const FloatingButtons = () => {
             </span>
           </a>
         )}
+
+        {/* BACK TO TOP */}
+        <button
+          type="button"
+          className="uh-float-btn uh-back-top"
+          onClick={scrollToTop} 
+          aria-label="Back to top"
+          title="Back to Top"
+        >
+          <i className="fa-solid fa-arrow-up"></i>
+          <span className="uh-float-tooltip">
+            Back to Top
+          </span>
+        </button>
 
       </div>
     </>
