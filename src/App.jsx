@@ -7,6 +7,8 @@ import Footer from './components/Footer'
 import About from './pages/About';
 import Contact from './pages/Contact';
 
+import PlasticPallets from './pages/PlasticPallets';
+
 
 import { useEffect } from "react";
 import AOS from "aos";
@@ -31,6 +33,8 @@ const App = () => {
       <Route path="/" element={<Home/>} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+
+        <Route path="/plastic-pallets" element={<PlasticPallets/>} />
 
 
       </Routes>

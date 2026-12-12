@@ -117,7 +117,7 @@ const Navbar = () => {
                             </li>
 
                             {/* Products Dropdown */}
-                            {/* <li className="nav-item dropdown">
+                            <li className="nav-item dropdown">
                                 <Link
                                     className="nav-link dropdown-toggle"
                                     to="/products"
@@ -130,8 +130,8 @@ const Navbar = () => {
 
                                 <ul className="dropdown-menu">
                                     <li>
-                                        <Link className="dropdown-item" to="/products/safety-products">
-                                            Safety Products
+                                        <Link className="dropdown-item" to="/plastic-pallets">
+                                            Hydraulic Power Pack
                                         </Link>
                                     </li>
 
@@ -140,7 +140,7 @@ const Navbar = () => {
                                             className="dropdown-item"
                                             to="/products/mig-tig-torches"
                                         >
-                                            MIG & TIG Torches
+                                            Hydraulic Cylinders
                                         </Link>
                                     </li>
 
@@ -149,7 +149,7 @@ const Navbar = () => {
                                             className="dropdown-item"
                                             to="/products/gas-cutters-pug-cutting-Mmchines"
                                         >
-                                            Gas Cutters & PUG Cutting Machines
+                                            Hydraulic Press Machine
                                         </Link>
                                     </li>
 
@@ -158,7 +158,7 @@ const Navbar = () => {
                                             className="dropdown-item"
                                             to="/products/welding-accessories-regulators"
                                         >
-                                            Welding Accessories & Regulators
+                                            Hydraulic Deep Draw Machine
                                         </Link>
                                     </li>
 
@@ -172,12 +172,8 @@ const Navbar = () => {
                                     </li>
 
                                 </ul>
-                            </li> */}
-                            <li className="nav-item">
-                                <NavLink className="nav-link" to="/">
-                                    Our Products
-                                </NavLink>
                             </li>
+                          
 
                             <li className="nav-item">
                                 <NavLink className="nav-link" to="/">
