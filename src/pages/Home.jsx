@@ -520,7 +520,7 @@ const Home = () => {
                                 </h2>
 
                                 <p className="uh-about-description" data-aos="fade-up">
-                                    Established in 2014, U-Tech Hydraulic is a manufacturer,
+                                    Established in 2014,<strong>U-Tech Hydraulic </strong>is a manufacturer,
                                     supplier, and trader of hydraulic machinery and industrial
                                     components. Our product range includes Industrial Hydraulic
                                     Power Packs, Scissor Lift Cylinders, Hydraulic Power Press

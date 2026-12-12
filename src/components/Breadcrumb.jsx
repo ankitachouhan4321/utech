@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const Breadcrumb = ({
     title = "Contact Us",
-    backgroundImage = "/img/breadcrumb.jpg",
+    backgroundImage = "/img/bread.png",
 }) => {
     return (
         <section
@@ -16,10 +16,8 @@ const Breadcrumb = ({
             <div className="container breadcrumb-container">
                 <div className="breadcrumb-content">
 
-                    <div className="breadcrumb-subtitle">
-                        <span></span>
-                        U-Tech Hydraulic
-                    </div>
+                  
+                  
 
                     <h1 className="breadcrumb-title">
                         {title}
