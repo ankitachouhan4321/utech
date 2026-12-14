@@ -130,17 +130,17 @@ const Navbar = () => {
 
                                 <ul className="dropdown-menu">
                                     <li>
-                                        <Link className="dropdown-item" to="/hydraulic-power-pack">
-                                            Hydraulic Power Pack
+                                        <Link className="dropdown-item" to="/hydraulic-cylinders">
+                                            Hydraulic Cylinders
                                         </Link>
                                     </li>
 
                                     <li>
                                         <Link
                                             className="dropdown-item"
-                                            to="/hydraulic-cylinders"
+                                            to="/hydraulic-power-pack"
                                         >
-                                            Hydraulic Cylinders
+                                            Hydraulic Power Pack
                                         </Link>
                                     </li>
 
@@ -156,18 +156,36 @@ const Navbar = () => {
                                     <li>
                                         <Link
                                             className="dropdown-item"
-                                            to="/hydraulic-deep-draw-machine"
+                                            to="/rubber-moulding-compression-hydraulic-press-machine"
                                         >
-                                            Hydraulic Deep Draw Machine
+                                            Rubber Moulding Compression Hydraulic Press Machine
                                         </Link>
                                     </li>
 
                                     <li>
                                         <Link
                                             className="dropdown-item border-0"
-                                            to="/hydraulic-bailing-press"
+                                            to="/pet-bottle-hydraulic-press-machine"
                                         >
-                                            Hydraulic Bailing Press
+                                            PET Bottle Hydraulic Press Machine
+                                        </Link>
+                                    </li>
+
+                                    <li>
+                                        <Link
+                                            className="dropdown-item border-0"
+                                            to="/vertical-scrap-baling-press-machine"
+                                        >
+                                            Vertical Scrap Baling Press Machine
+                                        </Link>
+                                    </li>
+
+                                    <li>
+                                        <Link
+                                            className="dropdown-item border-0"
+                                            to="/travelling-head-clicker-machine"
+                                        >
+                                            Travelling Head Clicker Machine
                                         </Link>
                                     </li>
 
