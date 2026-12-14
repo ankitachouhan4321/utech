@@ -130,7 +130,7 @@ const Navbar = () => {
 
                                 <ul className="dropdown-menu">
                                     <li>
-                                        <Link className="dropdown-item" to="/plastic-pallets">
+                                        <Link className="dropdown-item" to="/hydraulic-power-pack">
                                             Hydraulic Power Pack
                                         </Link>
                                     </li>
@@ -138,7 +138,7 @@ const Navbar = () => {
                                     <li>
                                         <Link
                                             className="dropdown-item"
-                                            to="/products/mig-tig-torches"
+                                            to="/hydraulic-cylinders"
                                         >
                                             Hydraulic Cylinders
                                         </Link>
@@ -147,7 +147,7 @@ const Navbar = () => {
                                     <li>
                                         <Link
                                             className="dropdown-item"
-                                            to="/products/gas-cutters-pug-cutting-Mmchines"
+                                            to="/hydraulic-press-machine"
                                         >
                                             Hydraulic Press Machine
                                         </Link>
@@ -156,7 +156,7 @@ const Navbar = () => {
                                     <li>
                                         <Link
                                             className="dropdown-item"
-                                            to="/products/welding-accessories-regulators"
+                                            to="/hydraulic-deep-draw-machine"
                                         >
                                             Hydraulic Deep Draw Machine
                                         </Link>
@@ -165,9 +165,9 @@ const Navbar = () => {
                                     <li>
                                         <Link
                                             className="dropdown-item border-0"
-                                            to="/products/brass-parts"
+                                            to="/hydraulic-bailing-press"
                                         >
-                                            Brass Parts
+                                            Hydraulic Bailing Press
                                         </Link>
                                     </li>
 
@@ -176,18 +176,11 @@ const Navbar = () => {
                           
 
                             <li className="nav-item">
-                                <NavLink className="nav-link" to="/">
-                                    Industries
-                                </NavLink>
-                            </li>
-
-                            <li className="nav-item">
                                 <NavLink className="nav-link" to="/contact">
                                     Contact Us
                                 </NavLink>
                             </li>
 
-                           
 
                             {/* Global Button */}
                             <li className="nav-item ms-lg-2 mt-3 mt-lg-0">

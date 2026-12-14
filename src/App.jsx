@@ -7,7 +7,12 @@ import Footer from './components/Footer'
 import About from './pages/About';
 import Contact from './pages/Contact';
 
-import PlasticPallets from './pages/PlasticPallets';
+import HydraulicPowerPack from './pages/HydraulicPowerPack';
+import HydraulicCylinders from './pages/HydraulicCylinders';
+import HydraulicPressMachine from './pages/HydraulicPressMachine'
+import HydraulicDeepDrawMachine from './pages/HydraulicDeepDrawMachine';
+import HydraulicBailingPress from './pages/HydraulicBailingPress';
+import ScrollToHash from './components/ScrollToHash';
 
 
 import { useEffect } from "react";
@@ -29,12 +34,17 @@ const App = () => {
   return (
     <>
     <Navbar/>
+      <ScrollToHash/>
     <Routes>
       <Route path="/" element={<Home/>} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
 
-        <Route path="/plastic-pallets" element={<PlasticPallets/>} />
+        <Route path="/hydraulic-power-pack" element={<HydraulicPowerPack />} />
+        <Route path="/hydraulic-cylinders" element={<HydraulicCylinders />} />
+        <Route path="/hydraulic-press-machine" element={<HydraulicPressMachine/>}/>
+        <Route path="/hydraulic-deep-draw-machine" element={<HydraulicDeepDrawMachine/>} />
+        <Route path='/hydraulic-bailing-press' element={<HydraulicBailingPress/>} />
 
 
       </Routes>

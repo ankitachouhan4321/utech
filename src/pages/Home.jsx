@@ -69,16 +69,17 @@ export const featuredProducts = [
     {
         id: 1,
         name: "Mini Hydraulic Power Pack",
-        slug: "mini-hydraulic-power-pack",
+        slug: "hydraulic-power-pack",
         category: "Hydraulic Power Packs",
         image: "/img/prod-1.png",
         description:
             "Compact mini hydraulic power pack designed to deliver reliable hydraulic power, smooth operation, and efficient performance for industrial machinery and equipment.",
     },
+
     {
         id: 2,
         name: "Electrical Mini Hydraulic Power Pack",
-        slug: "electrical-mini-hydraulic-power-pack",
+        slug: "hydraulic-power-pack",
         category: "Hydraulic Power Packs",
         image: "/img/prod-2.png",
         description:
@@ -87,7 +88,7 @@ export const featuredProducts = [
     {
         id: 3,
         name: "Scissor Lift Cylinder",
-        slug: "scissor-lift-cylinder",
+        slug: "hydraulic-cylinders",
         category: "Hydraulic Cylinders",
         image: "/img/prod-3.png",
         description:
@@ -96,7 +97,7 @@ export const featuredProducts = [
     {
         id: 4,
         name: "Industrial Hydraulic Cylinder",
-        slug: "industrial-hydraulic-cylinder",
+        slug: "hydraulic-cylinders",
         category: "Hydraulic Cylinders",
         image: "/img/prod-4.png",
         description:
@@ -105,7 +106,7 @@ export const featuredProducts = [
     {
         id: 5,
         name: "Hand Operated Hydraulic Press Machine",
-        slug: "hand-operated-hydraulic-press-machine",
+        slug: "hydraulic-press-machine",
         category: "Hydraulic Press Machines",
         image: "/img/prod-5.png",
         description:
@@ -113,9 +114,9 @@ export const featuredProducts = [
     },
     {
         id: 6,
-        name: "VERTICAL INJECTION MOULDING",
-        slug: "vertical-injection-moulding",
-        category: "Injection Moulding Machines",
+        name: "Vertical Injection Moulding",
+        slug: "hydraulic-press-machine",
+        category: "Hydraulic Press Machine",
         image: "/img/prod-6.png",
         description:
             "Vertical injection moulding machine designed for precision moulding, controlled material injection, and efficient production of plastic components.",
@@ -123,8 +124,8 @@ export const featuredProducts = [
     {
         id: 7,
         name: "Industrial Hydraulic Deep Drawing Machine",
-        slug: "industrial-hydraulic-deep-drawing-machine",
-        category: "Hydraulic Press Machines",
+        slug: "hydraulic-deep-draw-machine",
+        category: "Hydraulic Deep Draw Machine",
         image: "/img/prod-7.png",
         description:
             "Industrial hydraulic deep drawing machine designed for sheet metal forming, deep drawing operations, and accurate shaping of metal components.",
@@ -132,8 +133,8 @@ export const featuredProducts = [
     {
         id: 8,
         name: "Hydraulic Paper Bailing Press",
-        slug: "hydraulic-paper-bailing-press",
-        category: "Hydraulic Baling Press Machines",
+        slug: "hydraulic-bailing-press",
+        category: "Hydraulic Bailing Press",
         image: "/img/prod-8.png",
         description:
             "Hydraulic paper baling press designed to compress waste paper, cardboard, and recyclable materials into compact bales for easier storage and handling.",
@@ -197,7 +198,7 @@ const Home = () => {
                             {/* Hero Button */}
                             <div className="uh-hero-buttons" data-aos="fade-up">
 
-                                <a href="/" className="main-btn">
+                                <a href="/#product-sec" className="main-btn">
                                     <span>Explore Products</span>
                                     <i className="fa-solid fa-arrow-right"></i>
                                 </a>
@@ -338,7 +339,7 @@ const Home = () => {
                                         <h4>Hydraulic Power Pack</h4>
 
                                         <Link
-                                            to="/hydraulic-power-packs"
+                                            to="/hydraulic-power-pack"
                                             className="category-link"
                                         >
                                             Explore Category
@@ -388,7 +389,7 @@ const Home = () => {
                                         <h4>Hydraulic Press Machine </h4>
 
                                         <Link
-                                            to="/hydraulic-power-press"
+                                            to="/hydraulic-press-machine"
                                             className="category-link"
                                         >
                                             Explore Category
@@ -413,7 +414,7 @@ const Home = () => {
                                         <h4>Hydraulic Deep Drawing Machine </h4>
 
                                         <Link
-                                            to="/hydraulic-baling-press"
+                                            to="/hydraulic-deep-draw-machine"
                                             className="category-link"
                                         >
                                             Explore Category
@@ -438,7 +439,7 @@ const Home = () => {
                                         <h4>Hydraulic Bailing Press</h4>
 
                                         <Link
-                                            to="/hydraulic-components"
+                                            to="/hydraulic-bailing-press"
                                             className="category-link"
                                         >
                                             Explore Category
@@ -663,7 +664,6 @@ const Home = () => {
             {/* why-choose end */}
 
 
-            {/* ================= FEATURED PRODUCTS ================= */}
 
             {/* ================= FEATURED PRODUCTS ================= */}
             <section className="home-products-section py-5" id="product-sec">
@@ -803,10 +803,10 @@ const Home = () => {
                                         <div className="home-product-actions">
 
                                             <Link
-                                                to={`/products/${product.slug}`}
+                                                to={`/${product.slug}`}
                                                 className="main-btn home-product-view"
                                             >
-                                                <span>View Details</span>
+                                                <span>View More</span>
                                                 <i className="fa-solid fa-arrow-right"></i>
                                             </Link>
 
@@ -822,15 +822,7 @@ const Home = () => {
 
                     </Swiper>
 
-                    {/* View All Products */}
-                    <div className="text-center mt-4">
-
-                        <Link to="/" className="main-btn">
-                            <span>Explore All Products</span>
-                            <i className="fa-solid fa-arrow-right"></i>
-                        </Link>
-
-                    </div>
+                   
 
                 </div>
 

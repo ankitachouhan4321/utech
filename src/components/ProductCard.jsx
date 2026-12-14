@@ -26,7 +26,7 @@ export default function ProductCard({ product }) {
   return (
     <>
     <article className="product-card-section">
-      <div className="row g-4 g-lg-5">
+      <div className="row g-4 g-lg-5 align-items-center">
         {/* LEFT: PRODUCT IMAGES */}
         <div className="col-lg-5">
           <div className="product-main-image">
@@ -70,7 +70,7 @@ export default function ProductCard({ product }) {
         {/* RIGHT: PRODUCT INFORMATION */}
         <div className="col-lg-7">
           <div className="product-info">
-            <div className="product-category-label top-head">
+              <div className="product-category-label ">
               {product.categoryLabel}
             </div>
 
@@ -119,20 +119,23 @@ export default function ProductCard({ product }) {
             <div className="product-action-buttons">
               {whatsappNumber && (
                 <a
-                  href={`https://wa.me/${whatsappNumber}?text=${enquiryMessage}`}
-                  className="product-enquiry-btn"
+                    href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+                      `Hello U-Tech Hydraulic, I am interested in your ${product.name}. Please share the price and more details.`
+                    )}`}
+                  className="main-btn"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Enquiry Now ↗
+                  Enquiry Now 
+                    <i className="fa-solid fa-arrow-right"></i>
                 </a>
               )}
 
-              {phoneNumber && (
+              {/* {phoneNumber && (
                 <a href={`tel:${phoneNumber}`} className="product-call-btn">
                   Call Now
                 </a>
-              )}
+              )} */}
             </div>
           </div>
         </div>

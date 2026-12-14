@@ -5,660 +5,319 @@ export const products = [
 
   {
     id: 1,
-    category: "plastic-pallets",
-    categoryLabel: "Plastic Pallets",
-    name: "PIL-001 Plastic Pallet",
-    model: "PIL-001",
+    category: "hydraulic-power-pack",
+    categoryLabel: "Hydraulic Power Pack",
+    name: "Industrial Hydraulic Power Pack",
 
-    images: ["/img/Plastic-Pallets/1.png", "/img/Plastic-Pallets/1.1.png"],
+    images: ["/img/Power-Pack/1.png", "/img/Power-Pack/1.1.png"],
 
     description:
-      "PILCO PIL-001 Plastic Pallet is manufactured from HDPE material and features a perforated top surface for efficient industrial storage and material handling. With a static load capacity of 3000 kg, dynamic load capacity of 750 kg, and racking capacity of 750 kg, it is suitable for warehouse storage and logistics applications.",
+      "U-Tech Hydraulic Industrial Hydraulic Power Pack is designed to deliver reliable and efficient hydraulic power for industrial machinery, presses, injection moulding machines, and material handling equipment. It features rugged construction, low-noise operation, a compact design, and corrosion resistance. Its energy-saving design and durable construction make it suitable for various industrial applications.",
 
     specifications: [
-      ["Material", "HDPE"],
-      ["Dimension", "1200 x 1000 x 160 mm"],
-      ["Static", "3000 KG"],
-      ["Dynamic", "750 KG"],
-      ["Racking", "750 KG"],
-      ["Top Surface", "Perforated"],
+      [
+        "Application",
+        "Industrial Machinery, Presses, Injection Moulding Machines, Material Handling Equipment",
+      ],
+      ["Body Material", "Stainless Steel"],
+      ["Connectivity Type", "Threaded/Suction & Delivery Connections"],
+      ["Efficiency", "High Efficiency (Energy Saving Design)"],
+      [
+        "Features",
+        "Rugged Construction, Low Noise, Leak Proof, Corrosion Resistant, Compact Design",
+      ],
+      ["Force", "Other, Variable (Depends on pump and configuration)"],
+      ["Temperature Range", "-10C to +80C"],
+      ["Voltage", "230V/415V AC, 50 Hz"],
+      ["Delivery Time", "10 Days"],
+      ["Supply Ability", "100 Per Month"],
     ],
 
-    whatsapp: "+919810074596",
-    phone: "+919810074596",
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
   },
 
   {
     id: 2,
-    category: "plastic-pallets",
-    categoryLabel: "Plastic Pallets",
-    name: "PIL-001 With 4 Steel Bones Plastic Pallet",
-    model: "PIL-001 WITH 4 STEEL BONES",
+    category: "hydraulic-power-pack",
+    categoryLabel: "Hydraulic Power Pack",
+    name: "Mini Hydraulic Power Pack",
 
-    images: ["/img/Plastic-Pallets/2.png", "/img/Plastic-Pallets/2.1.png"],
+    images: ["/img/Power-Pack/2.png"],
 
     description:
-      "PILCO PIL-001 With 4 Steel Bones Plastic Pallet is a heavy-duty HDPE pallet designed for industrial storage, warehouse operations, and material handling. Featuring a perforated top surface and four steel reinforcements, it offers a static load capacity of 4000 kg, dynamic load capacity of 1000 kg, and racking capacity of 1000 kg for demanding storage requirements.",
+      "U-Tech Hydraulic Mini Hydraulic Power Pack is designed to provide reliable hydraulic power for various industrial applications. Its compact design, stainless steel construction, and efficient operation make it suitable for machinery with limited installation space. Available in different sizes, it offers dependable performance and easy operation.",
 
     specifications: [
-      ["Material", "HDPE"],
-      ["Dimension", "1200 x 1000 x 160 mm"],
-      ["Static", "4000 KG"],
-      ["Dynamic", "1000 KG"],
-      ["Racking", "1000 KG"],
-      ["Top Surface", "Perforated"],
+      ["Body Material", "Stainless Steel"],
+      ["Size", "Different Sizes Available"],
+      ["Usage", "Industrial"],
+      ["Delivery Time", "10 Days"],
+      ["Supply Ability", "100 Per Month"],
     ],
 
-    whatsapp: "+919810074596",
-    phone: "+919810074596",
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
   },
 
   {
     id: 3,
-    category: "plastic-pallets",
-    categoryLabel: "Plastic Pallets",
-    name: "PIL-001 With 8 Steel Bones Plastic Pallet",
-    model: "PIL-001 WITH 8 STEEL BONES",
+    category: "hydraulic-power-pack",
+    categoryLabel: "Hydraulic Power Pack",
+    name: "Electrical Mini Hydraulic Power Pack",
 
-    images: ["/img/Plastic-Pallets/3.png", "/img/Plastic-Pallets/3.1.png"],
+    images: ["/img/Power-Pack/3.png"],
 
     description:
-      "PILCO PIL-001 With 8 Steel Bones Plastic Pallet is manufactured from HDPE material and designed for heavy-duty industrial storage and material handling. Featuring a perforated top surface and eight steel reinforcements, it offers a static load capacity of 5000 kg, dynamic load capacity of 1200 kg, and racking capacity of 1000 kg. Suitable for warehouses, factories, and industrial storage applications.",
+      "U-Tech Hydraulic Electrical Mini Hydraulic Power Pack is designed to provide reliable and efficient hydraulic power for industrial machinery. Manufactured from stainless steel, it features a compact design, electric operation, and durable construction. It is suitable for various industrial applications requiring smooth operation and consistent performance.",
 
     specifications: [
-      ["Material", "HDPE"],
-      ["Dimension", "1200 x 1000 x 160 mm"],
-      ["Static", "5000 KG"],
-      ["Dynamic", "1200 KG"],
-      ["Racking", "1000 KG"],
-      ["Top Surface", "Perforated"],
+      ["Body Material", "Stainless Steel"],
+      ["Color", "Blue"],
+      ["Force", "Hydraulic"],
+      ["Power Source", "Electric"],
+      ["Size", "Standard"],
+      ["Usage", "Industrial"],
+      ["Warranty", "1 Year"],
+      ["Delivery Time", "10 Days"],
+      ["Supply Ability", "100 Per Month"],
     ],
 
-    whatsapp: "+919810074596",
-    phone: "+919810074596",
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
   },
+
+  // Hydraulic Cylinders start
 
   {
     id: 4,
-    category: "plastic-pallets",
-    categoryLabel: "Plastic Pallets",
-    name: "PIL-002 Plastic Pallet",
-    model: "PIL-002",
+    category: "hydraulic-cylinders",
+    categoryLabel: "Hydraulic Cylinders",
+    name: "Scissor Lift Cylinder",
 
-    images: ["/img/Plastic-Pallets/4.png", "/img/Plastic-Pallets/4.1.png"],
+    images: ["/img/Cylinders/1.png"],
 
     description:
-      "PILCO PIL-002 Plastic Pallet is manufactured from durable HDPE material for industrial storage, warehouse operations, and material handling. Designed with a perforated top surface as specified in the catalogue, it offers a static load capacity of 4000 kg, dynamic load capacity of 1000 kg, and racking capacity of 1000 kg. Measuring 1200 x 1200 x 170 mm, this pallet provides reliable support for heavy-duty storage applications.",
+      "U-Tech Hydraulic Scissor Lift Cylinder is designed to provide reliable lifting performance for scissor lifts and industrial equipment. Manufactured from stainless steel, it offers durable construction, smooth operation, and dependable performance. Available in different sizes, it is suitable for various industrial lifting applications.",
 
     specifications: [
-      ["Material", "HDPE"],
-      ["Dimension", "1200 x 1200 x 170 mm"],
-      ["Static", "4000 KG"],
-      ["Dynamic", "1000 KG"],
-      ["Racking", "1000 KG"],
-      ["Top Surface", "Perforated"],
+      ["Material", "Stainless Steel"],
+      ["Size", "Different Sizes Available"],
+      ["Structure", "General Cylinder"],
+      ["Usage", "Industrial"],
+      ["Delivery Time", "10 Days"],
+      ["Supply Ability", "100 Per Month"],
     ],
 
-    whatsapp: "+919810074596",
-    phone: "+919810074596",
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
   },
-
-  
-{
-  id: 5,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-002 With 4 Steel Bones Plastic Pallet",
-  model: "PIL-002 WITH 4 STEEL BONES",
-
-  images: [
-    "/img/Plastic-Pallets/5.png", "/img/Plastic-Pallets/5.1.png"
-  ],
-
-  description:
-    "PILCO PIL-002 With 4 Steel Bones Plastic Pallet is manufactured from HDPE material and designed for heavy-duty industrial storage and material handling. Featuring a plain top surface, three runners, and four steel reinforcements, it offers a static load capacity of 6000 kg, dynamic load capacity of 1200 kg, and racking capacity of 1200 kg. Suitable for warehouses, factories, and industrial storage applications.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 x 1000 x 160 mm"],
-    ["Static", "6000 KG"],
-    ["Dynamic", "1200 KG"],
-    ["Racking", "1200 KG"],
-    ["Top Surface", "Plain Top, 3 Runner"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 6,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-003 Plastic Pallet",
-  model: "PIL-003",
-
-  images: [
-    "/img/Plastic-Pallets/6.png", "/img/Plastic-Pallets/6.1.png"
-  ],
-
-  description:
-    "PILCO PIL-003 Plastic Pallet is manufactured from durable HDPE material for efficient warehouse storage, logistics, and industrial material handling. Designed with a perforated top surface and nine legs, it features a compact 1200 x 1000 x 135 mm structure with a static load capacity of 2500 kg and dynamic load capacity of up to 750 kg. This pallet offers a practical storage solution for warehouses and distribution facilities.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 x 1000 x 135 mm"],
-    ["Static", "2500 KG"],
-    ["Dynamic", "UPTO 750 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 9 LEGS"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-
-{
-  id: 7,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-004 Plastic Pallet",
-  model: "PIL-004",
-
-  images: [
-    "/img/Plastic-Pallets/7.png", "/img/Plastic-Pallets/7.1.png"
-  ],
-
-  description:
-    "PILCO PIL-004 Plastic Pallet is manufactured from durable HDPE material and designed for efficient industrial storage and material handling. Featuring a perforated top surface with nine legs, it provides a static load capacity of 2000 kg and a dynamic load capacity of 1000 kg. Its 1200 x 1000 x 135 mm design makes it suitable for warehouses, logistics, and distribution facilities.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 x 1000 x 135 mm"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "1000 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 9 LEGS"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 8,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-005 Plastic Pallet",
-  model: "PIL-005",
-
-  images: [
-    "/img/Plastic-Pallets/8.png", "/img/Plastic-Pallets/8.1.png"
-  ],
-
-  description:
-    "PILCO PIL-005 Plastic Pallet is made from HDPE material for reliable warehouse storage and industrial material handling. Designed with a plain top surface and nine legs, it offers a static load capacity of 2000 kg and a dynamic load capacity of up to 1000 kg. Measuring 1200 x 1000 x 135 mm, it provides a practical non-racking storage solution for warehouses and logistics operations.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 x 1000 x 135 mm"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "UPTO 1000 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PLAIN TOP, 9 LEGS"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-
-{
-  id: 9,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-006 Plastic Pallet",
-  model: "PIL-006",
-
-  images: [
-    "/img/Plastic-Pallets/9.png", "/img/Plastic-Pallets/9.1.png"
-  ],
-
-  description:
-    "PILCO PIL-006 Plastic Pallet is manufactured from durable HDPE material for industrial storage and material handling. Featuring a perforated top surface with six runners, it offers a static load capacity of 2000 kg and a dynamic load capacity of up to 750 kg. Measuring 1200 x 1000 x 135 mm, this non-racking pallet is suitable for warehouse storage, logistics, and material handling applications.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 x 1000 x 135 MM"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "UPTO 750 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 6 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 10,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-007 Plastic Pallet",
-  model: "PIL-007",
-
-  images: [
-    "/img/Plastic-Pallets/10.png", "/img/Plastic-Pallets/10.1.png"
-  ],
-
-  description:
-    "PILCO PIL-007 Plastic Pallet is made from HDPE material and designed for warehouse storage, logistics, and industrial material handling. It features a perforated top surface with six runners, offering a static load capacity of 2000 kg and a dynamic load capacity of up to 750 kg. Its 1100 x 1100 x 120 mm dimensions provide a practical non-racking storage solution for handling and organizing goods.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1100 x 1100 x 120 mm"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "UPTO 750 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 6 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-
-{
-  id: 11,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-008 Plastic Pallet",
-  model: "PIL-008",
-
-  images: [
-    "/img/Plastic-Pallets/11.png", "/img/Plastic-Pallets/11.1.png"
-  ],
-
-  description:
-    "PILCO PIL-008 Plastic Pallet is manufactured from durable HDPE material for warehouse storage and industrial material handling. Featuring a perforated top surface with three runners, it provides a static load capacity of 2000 kg and a dynamic load capacity of up to 1000 kg. Measuring 1200 x 800 x 145 mm, this non-racking pallet is suitable for organized storage, logistics, and material movement.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 X 800 X 145 MM"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "UPTO 1000 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 3 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 12,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-008 With 4 Steel Bones Plastic Pallet",
-  model: "PIL-008 WITH 4 STEEL BONES",
-
-  images: [
-    "/img/Plastic-Pallets/12.png", "/img/Plastic-Pallets/12.1.png"
-  ],
-
-  description:
-    "PILCO PIL-008 With 4 Steel Bones Plastic Pallet is a reinforced HDPE pallet designed for industrial storage and material handling. Featuring a perforated top surface, three runners, and four steel reinforcements, it offers a static load capacity of 2500 kg, dynamic load capacity of up to 1500 kg, and racking capacity of up to 750 kg. Its 1200 x 800 x 145 mm dimensions make it suitable for warehouse and logistics applications.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 X 800 X 145 MM"],
-    ["Static", "2500 KG"],
-    ["Dynamic", "UPTO 1500 KG"],
-    ["Racking", "UPTO 750 KG"],
-    ["Top Surface", "PERFORATED, 3 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-
-
-{
-  id: 13,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-009 Plastic Pallet",
-  model: "PIL-009",
-
-  images: [
-    "/img/Plastic-Pallets/13.png", "/img/Plastic-Pallets/13.1.png"
-  ],
-
-  description:
-    "PILCO PIL-009 Plastic Pallet is manufactured using 60% virgin and 40% reprocessed HDPE material for industrial storage and material handling. Featuring a perforated top surface with nine legs, it offers a static load capacity of 2000 kg and a dynamic load capacity of up to 500 kg. Measuring 1200 x 1000 x 135 mm, this non-racking pallet is suitable for warehouse storage, logistics, and general material handling applications.",
-
-  specifications: [
-    ["Material", "60% VIRGIN, 40% REPROCESSED HDPE"],
-    ["Dimension", "1200 X 1000 X 135 MM"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "UPTO 500 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 9 LEGS"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 14,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-010 Plastic Pallet",
-  model: "PIL-010",
-
-  images: [
-    "/img/Plastic-Pallets/14.png", "/img/Plastic-Pallets/14.1.png"
-  ],
-
-  description:
-    "PILCO PIL-010 Plastic Pallet is made from 60% virgin and 40% reprocessed HDPE material for efficient warehouse storage and industrial material handling. Designed with a plain top surface and nine legs, it provides a static load capacity of 2000 kg and a dynamic load capacity of up to 750 kg. With dimensions of 1200 x 1000 x 135 mm, this non-racking pallet is suitable for organized storage and logistics operations.",
-
-  specifications: [
-    ["Material", "60% VIRGIN, 40% REPROCESSED HDPE"],
-    ["Dimension", "1200 X 1000 X 135 MM"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "UPTO 750 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PLAIN TOP, 9 LEGS"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-
-{
-  id: 15,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-011 Plastic Pallet",
-  model: "PIL-011",
-
-  images: [
-    "/img/Plastic-Pallets/15.png", "/img/Plastic-Pallets/15.1.png"
-  ],
-
-  description:
-    "PILCO PIL-011 Plastic Pallet is manufactured using 60% virgin and 40% reprocessed HDPE material for industrial storage and material handling. Featuring a perforated top surface with six runners, it provides a static load capacity of 2000 kg and a dynamic load capacity of approximately 750–1000 kg. Measuring 1100 x 1100 x 120 mm, this non-racking pallet is suitable for warehouse storage, logistics, and general material handling applications.",
-
-  specifications: [
-    ["Material", "60% VIRGIN, 40% REPROCESSED HDPE"],
-    ["Dimension", "1100 X 1100 X 120 MM"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "750-1000 KG APPROX"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 6 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 16,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-012 Plastic Pallet",
-  model: "PIL-012",
-
-  images: [
-    "/img/Plastic-Pallets/16.png", "/img/Plastic-Pallets/16.1.png"
-  ],
-
-  description:
-    "PILCO PIL-012 Plastic Pallet is made from 60% virgin and 40% reprocessed HDPE material for efficient warehouse storage and industrial material handling. Designed with a perforated top surface and three runners, it offers a static load capacity of 2000 kg and a dynamic load capacity of up to 1000 kg. Its 1200 x 800 x 145 mm dimensions make it a practical non-racking solution for warehouses, logistics, and material movement.",
-
-  specifications: [
-    ["Material", "60% VIRGIN, 40% REPROCESSED HDPE"],
-    ["Dimension", "1200 X 800 X 145 MM"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "UPTO 1000 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 3 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-
-{
-  id: 17,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-014 Plastic Pallet",
-  model: "PIL-014",
-
-  images: [
-    "/img/Plastic-Pallets/17.png", "/img/Plastic-Pallets/17.1.png"
-  ],
-
-  description:
-    "PILCO PIL-014 Plastic Pallet is manufactured using 60% virgin and 40% reprocessed HDPE material for heavy-duty industrial storage and material handling. Featuring a perforated top surface with six runners, it offers a static load capacity of 4000 kg and a dynamic load capacity of up to 1500 kg. Measuring 1100 x 1100 x 150 mm, this non-racking pallet is suitable for warehouses, logistics, and industrial storage applications.",
-
-  specifications: [
-    ["Material", "60% VIRGIN, 40% REPROCESSED HDPE"],
-    ["Dimension", "1100 x 1100 x 150"],
-    ["Static", "4000 KG"],
-    ["Dynamic", "UPTO 1500 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 6 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 18,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-015 Plastic Pallet",
-  model: "PIL-015",
-
-  images: [
-    "/img/Plastic-Pallets/18.png", "/img/Plastic-Pallets/18.1.png"
-  ],
-
-  description:
-    "PILCO PIL-015 Plastic Pallet is made from 60% virgin and 40% reprocessed HDPE material for warehouse storage and industrial material handling. Designed with a perforated top surface and six runners, it provides a static load capacity of 2000 kg and a dynamic load capacity of up to 700 kg. With dimensions of 1300 x 1100 x 120 mm, this non-racking pallet is suitable for organized warehouse storage, logistics, and general material handling operations.",
-
-  specifications: [
-    ["Material", "60% VIRGIN, 40% REPROCESSED HDPE"],
-    ["Dimension", "1300 X 1100 X 120 MM"],
-    ["Static", "2000 KG"],
-    ["Dynamic", "UPTO 700 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PERFORATED, 6 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-
-{
-  id: 19,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-016 Plastic Pallet",
-  model: "PIL-016",
-
-  images: [
-    "/img/Plastic-Pallets/19.png", "/img/Plastic-Pallets/19.1.png"
-  ],
-
-  description:
-    "PILCO PIL-016 Plastic Pallet is manufactured from semi virgin HDPE material for heavy-duty industrial storage and material handling. Featuring a plain top surface with nine legs, it offers a static load capacity of 4000 kg and a dynamic load capacity of up to 1000 kg. Its 1200 x 1000 x 135 mm dimensions make it a practical non-racking pallet for warehouses, logistics, and industrial storage applications.",
-
-  specifications: [
-    ["Material", "SEMI VIRGIN HDPE"],
-    ["Dimension", "1200 x 1000 x 135"],
-    ["Static", "4000 KG"],
-    ["Dynamic", "UPTO 1000 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "PLAIN TOP, 9 LEGS"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 20,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-017 Plastic Pallet",
-  model: "PIL-017",
-
-  images: [
-    "/img/Plastic-Pallets/20.png", "/img/Plastic-Pallets/20.1.png"
-  ],
-
-  description:
-    "PILCO PIL-017 Plastic Pallet is manufactured from durable HDPE material for industrial storage, warehouse operations, and material handling. Featuring a plain top surface with three runners, it provides a static load capacity of 4000 kg, dynamic load capacity of up to 1000 kg, and racking capacity of up to 500 kg. Measuring 1200 x 1000 x 160 mm, this pallet is suitable for organized warehouse storage and logistics applications.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 X 1000 X 160 MM"],
-    ["Static", "4000 KG"],
-    ["Dynamic", "UPTO 1000 KG"],
-    ["Racking", "UPTO 500 KG"],
-    ["Top Surface", "PLAIN TOP, 3 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-
-{
-  id: 21,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-017 With Steel Bones Plastic Pallet",
-  model: "PIL-017 WITH STEEL BONES",
-
-  images: [
-    "/img/Plastic-Pallets/21.png", "/img/Plastic-Pallets/21.1.png"
-  ],
-
-  description:
-    "PILCO PIL-017 With Steel Bones Plastic Pallet is manufactured from durable HDPE material and reinforced with steel bones for heavy-duty industrial storage and material handling. Featuring a plain top surface with three runners, it offers a static load capacity of 6000 kg, dynamic load capacity of up to 1200 kg, and racking capacity of up to 1000 kg. Its 1200 x 1000 x 160 mm dimensions make it suitable for warehouse storage and logistics applications.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 X 1000 X 160 MM"],
-    ["Static", "6000 KG"],
-    ["Dynamic", "UPTO 1200 KG"],
-    ["Racking", "UPTO 1000 KG"],
-    ["Top Surface", "PLAIN TOP, 3 RUNNER"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 22,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-018 Plastic Pallet",
-  model: "PIL-018",
-
-  images: [
-    "/img/Plastic-Pallets/22.png", "/img/Plastic-Pallets/22.1.png"
-  ],
-
-  description:
-    "PILCO PIL-018 Plastic Pallet is manufactured from HDPE material and features a perforated, reversible top surface for versatile industrial storage and material handling. Measuring 1200 x 1000 x 150 mm, it is available with static load capacities of 3000, 4000, or 6000 kg, dynamic load capacities of up to 750, 1000, or 1200 kg, and racking capacities of NA, 300, or 700 kg depending on the configuration. Suitable for warehouses, factories, and logistics operations.",
-
-  specifications: [
-    ["Material", "HDPE"],
-    ["Dimension", "1200 X 1000 X 150 MM"],
-    ["Static", "3000/4000/6000 KG"],
-    ["Dynamic", "UPTO 750/1000/1200 KG"],
-    ["Racking", "NA/300/700 KG"],
-    ["Top Surface", "PERFORATED, REVERSIBLE"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-{
-  id: 23,
-  category: "plastic-pallets",
-  categoryLabel: "Plastic Pallets",
-  name: "PIL-019 Plastic Pallet",
-  model: "PIL-019",
-
-  images: [
-    "/img/Plastic-Pallets/23.png",
-  ],
-
-  description:
-    "PILCO PIL-019 Plastic Pallet is manufactured from recycled plastic and designed for industrial storage, warehouse operations, and material handling. Available in custom dimensions and top surface configurations, it offers a static load capacity of 2000–5000 kg and a dynamic load capacity of 500–1000 kg. This non-racking pallet provides a customizable solution for different storage and logistics requirements.",
-
-  specifications: [
-    ["Material", "RECYCLED PLASTIC"],
-    ["Dimension", "CUSTOM"],
-    ["Static", "2000 - 5000 KG"],
-    ["Dynamic", "500-1000 KG"],
-    ["Racking", "NA"],
-    ["Top Surface", "CUSTOM"],
-  ],
-
-  whatsapp: "+919810074596",
-  phone: "+919810074596",
-},
-
-  // Cable Tray start
 
   {
-    id: 28,
-    category: "cable-trays",
-    categoryLabel: "Cable Trays",
-    name: "GI Perforated Cable Trays",
-    model: "",
+    id: 5,
+    category: "hydraulic-cylinders",
+    categoryLabel: "Hydraulic Cylinders",
+    name: "Industrial Hydraulic Cylinder",
 
-    images: ["/img/Cable-Tray/1.png"],
+    images: ["/img/Cylinders/2.png"],
 
     description:
-      "GI Perforated Cable Trays feature a hot-dip galvanized finish for cable routing and support in industrial electrical installations. These trays are supplied with coupler plates and test certificates, with a standard flange design and perforated construction for organized cable management.",
+      "U-Tech Hydraulic Industrial Hydraulic Cylinder is designed to deliver reliable performance in various industrial applications. It features a hard chrome-plated high tensile steel rod and high-quality seals for smooth operation and durability. Available in different sizes and shaft diameters, it is suitable for various industrial hydraulic systems.",
 
     specifications: [
-      ["Product Type", "GI Perforated Cable Tray"],
-      ["Width", "75 mm"],
-      ["Thickness", "2.0 mm (14G)"],
-      ["Height", "40 mm"],
-      ["Length", "2500 mm (2.5 m)"],
-      ["Finish", "Hot-Dip Galvanized"],
-      ["Tray Type", "Standard Flange"],
-      ["Included Accessories", "Coupler Plates"],
-      ["Standard", "IS 1079"],
-      ["Zinc Coating", "65 Microns or 460 GSM per Metre Square"],
-      ["Documentation", "Test Certificates Provided"],
+      ["Power", "Hydraulic"],
+      ["Rod", "Hard chrome-plated high tensile steel"],
+      ["Seals Type", "High quality polyurethane/NBR/Viton seals"],
+      ["Shaft Diameter", "Range from 25 mm to 250 mm Millimeter (mm)"],
+      ["Size", "Different Sizes Available"],
+      ["Structure", "General Cylinder"],
+      ["Temperature", "-20C to +80C Celsius (oC)"],
+      ["Usage", "Industrial"],
+      ["Delivery Time", "10 Days"],
+      ["Supply Ability", "100 Per Month"],
     ],
 
-    whatsapp: "+919810074596",
-    phone: "+919810074596",
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
   },
 
-]
+  {
+    id: 6,
+    category: "hydraulic-cylinders",
+    categoryLabel: "Hydraulic Cylinders",
+    name: "Hydraulic Cylinder",
+
+    images: ["/img/Cylinders/3.png"],
+
+    description:
+      "U-Tech Hydraulic Hydraulic Cylinder is designed to deliver reliable performance in various industrial applications. Manufactured from stainless steel with a hard chrome plated steel rod, it supports operating pressure up to 350 Bar. Its high-quality polyurethane and rubber seals ensure smooth operation, durability, and dependable performance in hydraulic systems.",
+
+    specifications: [
+      ["Material", "Stainless Steel"],
+      ["Power", "Other, Hydraulic powered"],
+      ["Pressure", "Up to 350 Bar Bar"],
+      ["Rod", "Hard chrome plated steel"],
+      ["Seals Type", "High-quality polyurethane and rubber seals"],
+      ["Structure", "General Cylinder"],
+      ["Temperature", "-20C to 80C Celsius (oC)"],
+      ["Usage", "Industrial"],
+      ["Delivery Time", "10 Days"],
+      ["Supply Ability", "100 Per Month"],
+    ],
+
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
+  },
+
+  {
+    id: 7,
+    category: "hydraulic-cylinders",
+    categoryLabel: "Hydraulic Cylinders",
+    name: "Tierod Hydraulic Cylinder",
+
+    images: ["/img/Cylinders/4.png", "/img/Cylinders/4.1.png"],
+
+    description:
+      "U-Tech Hydraulic Tierod Hydraulic Cylinder is designed for reliable performance in various industrial hydraulic applications. Manufactured from stainless steel with a hard chrome plated steel rod, it supports operating pressure up to 250 bar. With customisable capacity, dimensions, and stroke length up to 2000 mm, it offers durable construction, smooth operation, and dependable performance.",
+
+    specifications: [
+      ["Capacity", "Depending on bore and stroke, customizable"],
+      ["Dimensions", "Variable as per application requirement"],
+      ["Material", "Stainless Steel"],
+      ["Max. Stroke", "Up to 2000 mm (custom available)"],
+      ["Power", "Other, Hydraulic powered"],
+      ["Pressure", "Up to 250 bar"],
+      ["Rod", "Hard chrome plated steel rod"],
+      ["Wall Thickness", "5-8 mm (varies as per model)"],
+      ["Delivery Time", "10 Days"],
+      ["Supply Ability", "100 Per Month"],
+    ],
+
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
+  },
+
+  // Hydraulic Press Machine start
+
+  {
+    id: 8,
+    category: "hydraulic-press-machine",
+    categoryLabel: "Hydraulic Press Machine",
+    name: "Hand Operated Hydraulic Press Machine",
+
+    images: ["/img/Press-Machine/1.png", "/img/Press-Machine/1.1.png"],
+
+    description:
+      "U-Tech Hydraulic Hand Operated Hydraulic Press Machine is designed for reliable and efficient industrial pressing operations without requiring electrical power. It features a standard nominal force of 10 tons, durable construction, and simple manual operation. Available in different sizes with customizable options, it is suitable for various industrial pressing and assembly applications.",
+
+    specifications: [
+      ["Condition", "New"],
+      ["Motor", "Not Applicable (Hand Operated)"],
+      ["Nominal Force", "10 Ton (Standard), Customizable Options"],
+      ["Power Source", "Hydraulic"],
+      ["Power(W)", "Hand Operated (No Electric Power Required)"],
+      ["Size", "Different Sizes Available"],
+      ["Usage", "Industrial"],
+      ["Working Table Size", "300 mm x 300 mm (Approx.)"],
+      ["Delivery Time", "10 Days"],
+      ["Supply Ability", "100 Per Month"],
+    ],
+
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
+  },
+
+  {
+    id: 9,
+    category: "hydraulic-press-machine",
+    categoryLabel: "Hydraulic Press Machine",
+    name: "Vertical Injection Moulding",
+
+    images: ["/img/Press-Machine/2.png"],
+
+    description:
+      "U-Tech Hydraulic Vertical Injection Moulding Machine is designed for efficient and precise moulding operations. Equipped with a hydraulic motor, proportional valve, and solenoid valve, it delivers smooth and controlled performance. With a nominal force of 35 tons and a maximum opening distance of 400 mm, it is suitable for various industrial moulding applications.",
+
+    specifications: [
+      ["Condition", "New"],
+      ["Max Opening Distance", "400 mm"],
+      ["Motor", "Hydraulic Motor"],
+      ["Nominal Force", "35 Tons"],
+      ["Proportional Valve", "Yes"],
+      ["Solenoid Valve", "Available"],
+      ["Voltage", "380 V"],
+      ["Working Table Size", "400 mm x 350 mm"],
+      ["Delivery Time", "7 Days"],
+    ],
+
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
+  },
+
+  // Hydraulic Deep Drawing Machine start
+
+  {
+    id: 10,
+    category: "hydraulic-deep-draw-machine",
+    categoryLabel: "Hydraulic Deep Draw Machine",
+    name: "Industrial Hydraulic Deep Drawing Machine",
+
+    images: ["/img/Deep-Drawing/1.png"],
+
+    description:
+      "U-Tech Hydraulic Industrial Hydraulic Deep Drawing Machine is designed for precise and efficient metal forming operations. It is suitable for automotive, aerospace, appliance, and other manufacturing industries for producing automobile body panels, kitchen sinks, metal containers, and complex metal shapes. Its robust construction ensures reliable performance, smooth operation, and long service life.",
+
+    specifications: [
+      ["Usage", "Industrial"],
+      ["Power Source", "Hydraulic"],
+      ["Size", "Different Sizes Available"],
+      ["Condition", "New"],
+      ["Minimum Order Quantity", "1 Unit"],
+      ["FOB Port", "delhi"],
+      ["Payment Terms", "Cash Advance (CA)"],
+      ["Supply Ability", "1 Unit Per Month"],
+      ["Delivery Time", "1 Week"],
+      ["Sample Available", "No"],
+      ["Packaging Details", "wooden packing"],
+      ["Main Domestic Market", "All India"],
+      ["Certifications", "msme"],
+    ],
+
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
+  },
+
+  // Hydraulic Bailing Press start
+
+  {
+    id: 11,
+    category: "hydraulic-bailing-press",
+    categoryLabel: "Hydraulic Bailing Press",
+    name: "Hydraulic Paper Bailing Press",
+
+    images: ["/img/Bailing-Press/1.png"],
+
+    description:
+      "U-Tech Hydraulic Paper Bailing Press is designed for compressing and baling waste paper materials, including newspapers, cardboard boxes, office papers, and other paper waste. Manufactured using quality materials and modern engineering techniques, it offers reliable performance, easy operation, and durable construction. It helps industries reduce storage space and improve waste handling efficiency.",
+
+    specifications: [
+      ["Usage", "Industrial"],
+      ["Power Source", "Hydraulic"],
+      ["Size", "Different Sizes Available"],
+      ["Condition", "New"],
+      ["Minimum Order Quantity", "1 Piece"],
+      ["FOB Port", "DELHI"],
+      ["Payment Terms", "Others"],
+      ["Supply Ability", "10 Pieces Per Month"],
+      ["Delivery Time", "10 Days"],
+      ["Sample Available", "No"],
+      ["Main Domestic Market", "All India"],
+    ],
+
+    whatsapp: "+919899930108",
+    phone: "+919899930108",
+  },
+];
 
 
 

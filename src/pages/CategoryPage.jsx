@@ -1,9 +1,9 @@
 
 import React, { useMemo, useState } from "react";
 
-import Breadcrumb from "../component/Breadcrumb";
-import ProductSearch from "../component/ProductSearch";
-import ProductCard from "../component/ProductCard";
+import Breadcrumb from "../components/Breadcrumb";
+import ProductSearch from "../components/ProductSearch";
+import ProductCard from "../components/ProductCard";
 
 import { products } from "../data/products";
 
@@ -12,6 +12,8 @@ export default function CategoryPage({
     title,
     heading,
     description,
+    description2,
+    description3,
     children,
 }) {
 
@@ -58,7 +60,21 @@ export default function CategoryPage({
                                 {description}
                             </p>
                         )}
+
+                        {description2 && (
+                            <p className="category-description text-center">
+                                {description2}
+                            </p>
+                        )}
+
+                        {description3 && (
+                            <p className="category-description text-center">
+                                {description3}
+                            </p>
+                        )}
+
                     </div>
+
                     {/* CATEGORY INTRODUCTION END */}
 
                     {/* PRODUCT SEARCH */}

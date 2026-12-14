@@ -155,11 +155,11 @@ const Footer = () => {
                   Home
                 </Link>
 
-                <Link to="/">
+                <Link to="/about">
                   About Us
                 </Link>
 
-                <Link to="/">
+                <Link to="/contact">
                   Contact Us
                 </Link>
 
@@ -177,21 +177,26 @@ const Footer = () => {
 
                 <div className="uh-footer-links-grid">
 
-                  <Link to="/">
-                    Hydraulic Power Packs
+                  <Link to="/hydraulic-power-pack">
+                    Hydraulic Power Pack
                   </Link>
 
-                  <Link to="/">
-                    Scissor Lift Cylinders
+                  <Link to="/hydraulic-cylinders">
+                    Hydraulic Cylinders
                   </Link>
 
-                  <Link to="/">
-                    Hydraulic Press Machines
+                  <Link to="/hydraulic-press-machine">
+                    Hydraulic Press Machine
                   </Link>
 
-                  <Link to="/">
-                    Hydraulic Baling Presses
+                  <Link to="/hydraulic-deep-draw-machine">
+                    Hydraulic Deep Draw Machine
                   </Link>
+
+                  <Link to="/hydraulic-bailing-press">
+                    Hydraulic Bailing Press
+                  </Link>
+
 
                 </div>
 
@@ -209,6 +214,7 @@ const Footer = () => {
                   <a href="tel:+919899930108">
                     +91 98999 30108
                   </a>
+                
 
                 </div>
 
@@ -244,12 +250,6 @@ const Footer = () => {
 
             </div>
 
-            {/* COLUMN 4 - PHONE & SOCIAL */}
-            <div className="uh-footer-last">
-
-             
-
-            </div>
 
           </div>
 
