@@ -2,11 +2,11 @@
 import React, { useState } from "react";
 
 // Replace with U-Tech Hydraulic's actual email address
-const CONTACT_EMAIL = "utechhydraulic07@gmail.com";
+const CONTACT_EMAIL = "info.viraladsmedia@gmail.com";
 
 const initialForm = {
     name: "",
-    company: "",
+    address: "",
     email: "",
     phone: "",
     message: "",
@@ -64,10 +64,7 @@ const ContactForm = () => {
 
         data.append("Name", formData.name.trim());
 
-        data.append(
-            "Company",
-            formData.company.trim() || "Not Provided"
-        );
+        data.append("Address", formData.address.trim() || "Not Provided");
 
         data.append("email", formData.email.trim());
         data.append("Phone", formData.phone.trim());
@@ -179,19 +176,21 @@ const ContactForm = () => {
 
                     {/* Company Name */}
 
+
                     <div className="col-md-6">
                         <input
                             type="text"
-                            name="company"
-                            value={formData.company}
+                            name="address"
+                            value={formData.address}
                             onChange={handleChange}
                             className="contact-input"
-                            placeholder="Company Name"
-                            aria-label="Company Name"
-                            maxLength={120}
-                            autoComplete="organization"
+                            placeholder="Address"
+                            aria-label="Address"
+                            maxLength={250}
+                            autoComplete="street-address"
                         />
                     </div>
+
 
                     {/* Email Address */}
 
