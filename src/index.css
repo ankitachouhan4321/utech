@@ -35,6 +35,9 @@
 /* =========================================
    GLOBAL REUSABLE HEADINGS
 ========================================= */
+html, body{
+overflow-x: hidden;
+}
 
 /* Small Section Label */
 .sub-heading {
@@ -735,11 +738,14 @@ a.top-header-item:hover {
 } */
 
 .site-header .dropdown-item {
-  padding: 10px 20px;
+  padding: 10px 10px;
   font-size: 14px;
   font-weight: 500;
   border-bottom: 1px solid rgba(128, 128, 128, 0.336);
   position: relative;
+     white-space: normal !important;
+    overflow-wrap: break-word;
+
 }
 
 .site-header .dropdown-menu {
@@ -769,11 +775,14 @@ a.top-header-item:hover {
 /* Responsive */
 
 @media (max-width: 991.98px) {
+  .site-header .dropdown-item {
+    padding: 10px 10px;
+  }
   .navbar-collapse {
     position: absolute;
     top: 100%;
     left: 0;
-    width: 280px;
+    width: fit-content;
     height: calc(100vh - 80px);
     background: #fff;
     padding: 20px;
@@ -819,7 +828,7 @@ a.top-header-item:hover {
 
   .site-header .dropdown-menu {
     border: 0;
-    padding-left: 12px;
+    padding-left: 2px;
   }
 }
 
@@ -1132,7 +1141,7 @@ a.top-header-item:hover {
   }
 
   .heading {
-    font-size: 28px;
+    font-size: 24px;
     line-height: 1.2;
     letter-spacing: -0.8px;
     margin-bottom: 20px;

@@ -309,13 +309,13 @@ const Home = () => {
                             }}
                             breakpoints={{
                                 576: {
-                                    slidesPerView: 2,
-                                },
-                                992: {
                                     slidesPerView: 3,
                                 },
-                                1200: {
+                                992: {
                                     slidesPerView: 4,
+                                },
+                                1200: {
+                                    slidesPerView: 5,
                                 },
                                 1600: {
                                     slidesPerView: 7,
