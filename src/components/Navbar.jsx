@@ -138,7 +138,7 @@ const Navbar = () => {
                                     <li>
                                         <Link
                                             className="dropdown-item"
-                                            to="/hydraulic-power-pack"
+                                            to="/hydraulic-power-Pack"
                                         >
                                             Hydraulic Power Pack
                                         </Link>
@@ -164,7 +164,7 @@ const Navbar = () => {
 
                                     <li>
                                         <Link
-                                            className="dropdown-item border-0"
+                                            className="dropdown-item "
                                             to="/pet-bottle-hydraulic-press-machine"
                                         >
                                             PET Bottle Hydraulic Press Machine
@@ -173,7 +173,7 @@ const Navbar = () => {
 
                                     <li>
                                         <Link
-                                            className="dropdown-item border-0"
+                                            className="dropdown-item "
                                             to="/vertical-scrap-baling-press-machine"
                                         >
                                             Vertical Scrap Baling Press Machine

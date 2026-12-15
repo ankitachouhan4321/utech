@@ -68,76 +68,76 @@ const testimonials = [
 export const featuredProducts = [
     {
         id: 1,
-        name: "Mini Hydraulic Power Pack",
-        slug: "hydraulic-power-pack",
-        category: "Hydraulic Power Packs",
-        image: "/img/prod-1.png",
+        name: "Industrial Hydraulic Cylinder",
+        slug: "hydraulic-cylinders",
+        category: "Hydraulic Cylinders",
+        image: "/img/Cylinders/1.png",
         description:
-            "Compact mini hydraulic power pack designed to deliver reliable hydraulic power, smooth operation, and efficient performance for industrial machinery and equipment.",
+            "The Industrial Hydraulic Cylinder from U-Tech Hydraulic is designed to deliver controlled linear force,",
     },
 
     {
         id: 2,
-        name: "Electrical Mini Hydraulic Power Pack",
-        slug: "hydraulic-power-pack",
-        category: "Hydraulic Power Packs",
-        image: "/img/prod-2.png",
+        name: "Single Acting Hydraulic Cylinder",
+        slug: "hydraulic-cylinders",
+        category: "Hydraulic Cylinders",
+        image: "/img/Cylinders/2.png",
         description:
-            "Electric motor-driven mini hydraulic power pack designed to provide controlled hydraulic pressure and dependable operation for various industrial applications.",
+            "The Single Acting Hydraulic Cylinder from U-Tech Hydraulic is designed to generate controlled linear force using hydraulic pressure in one direction,",
     },
     {
         id: 3,
-        name: "Scissor Lift Cylinder",
-        slug: "hydraulic-cylinders",
-        category: "Hydraulic Cylinders",
-        image: "/img/prod-3.png",
+        name: "Mini Hydraulic Power Pack",
+        slug: "hydraulic-power-pack",
+        category: "Hydraulic Power Pack",
+        image: "/img/Power-Pack/1.png",
         description:
-            "Durable scissor lift hydraulic cylinder designed for controlled lifting, stable movement, and reliable performance in hydraulic scissor lift systems.",
+            "The Mini Hydraulic Power Pack from U-Tech Hydraulic is designed to provide reliable and efficient hydraulic power in applications with limited",
     },
     {
         id: 4,
-        name: "Industrial Hydraulic Cylinder",
-        slug: "hydraulic-cylinders",
-        category: "Hydraulic Cylinders",
-        image: "/img/prod-4.png",
+        name: "Hydraulic Power Pack",
+        slug: "hydraulic-power-pack",
+        category: "Hydraulic Power Pack",
+        image: "/img/Power-Pack/2.png",
         description:
-            "Heavy-duty industrial hydraulic cylinder designed to provide controlled linear movement, reliable force, and efficient operation in industrial machinery.",
+            "The Hydraulic Power Pack from U-Tech Hydraulic is designed to generate and supply reliable hydraulic power for various industrial machinery and",
     },
     {
         id: 5,
-        name: "Hand Operated Hydraulic Press Machine",
+        name: "4-Pillar Hydraulic Press Machine",
         slug: "hydraulic-press-machine",
-        category: "Hydraulic Press Machines",
-        image: "/img/prod-5.png",
+        category: "Hydraulic Press Machine",
+        image: "/img/Press-Machine/1.png",
         description:
-            "Hand operated hydraulic press machine designed for controlled pressing, straightening, and assembly operations in workshops and industrial applications.",
+            "The 4-Pillar Hydraulic Press Machine from U-Tech Hydraulic is designed to deliver precise pressing, uniform pressure distribution,",
     },
     {
         id: 6,
-        name: "Vertical Injection Moulding",
+        name: "H-Frame Hydraulic Press Machine",
         slug: "hydraulic-press-machine",
         category: "Hydraulic Press Machine",
-        image: "/img/prod-6.png",
+        image: "/img/Press-Machine/2.png",
         description:
-            "Vertical injection moulding machine designed for precision moulding, controlled material injection, and efficient production of plastic components.",
+            "The H-Frame Hydraulic Press Machine from U-Tech Hydraulic is designed to deliver powerful and controlled pressing operations for various ",
     },
     {
         id: 7,
-        name: "Industrial Hydraulic Deep Drawing Machine",
-        slug: "hydraulic-deep-draw-machine",
-        category: "Hydraulic Deep Draw Machine",
-        image: "/img/prod-7.png",
+        name: "PET Bottle Hydraulic Press Machine",
+        slug: "pet-bottle-hydraulic-press-machine",
+        category: "PET Bottle Hydraulic Press Machine",
+        image: "/img/PET-Bottle/1.png",
         description:
-            "Industrial hydraulic deep drawing machine designed for sheet metal forming, deep drawing operations, and accurate shaping of metal components.",
+            "The PET Bottle Hydraulic Press Machine from U-Tech Hydraulic is designed for efficient compression and baling of waste PET bottles and plastic materials.",
     },
     {
         id: 8,
-        name: "Hydraulic Paper Bailing Press",
-        slug: "hydraulic-bailing-press",
-        category: "Hydraulic Bailing Press",
-        image: "/img/prod-8.png",
+        name: "Scrap Paper Baling Machine",
+        slug: "vertical-scrap-baling-press-machine",
+        category: "Vertical Scrap Baling Press Machine",
+        image: "/img/Vertical-Scrap-Baling-Press/1.png",
         description:
-            "Hydraulic paper baling press designed to compress waste paper, cardboard, and recyclable materials into compact bales for easier storage and handling.",
+            "The Scrap Paper Baling Machine from U-Tech Hydraulic is designed for efficient compression and baling of waste paper, cardboard, newspapers, and",
     },
 ];
 
@@ -272,18 +272,18 @@ const Home = () => {
 
             {/* category start */}
 
-<section
+            <section
                 id="category-sec"
                 className="py-lg-5 py-3 side-space"
             >
-                <div className="container-lg">
+                <div className="container-fluid">
 
                     {/* SECTION HEADING */}
                     <div className="row text-center mb-4">
                         <div className="col-12">
 
                             <h2 className="heading mb-0" data-aos="fade-up">
-                                Explore Our 
+                                Explore Our
                                 Hydraulic Machinery Categories
                             </h2>
 
@@ -318,43 +318,18 @@ const Home = () => {
                                     slidesPerView: 4,
                                 },
                                 1600: {
-                                    slidesPerView: 5,
+                                    slidesPerView: 7,
                                 },
                             }}
                             className="categorySwiper"
                         >
 
-                            {/* 01 - Hydraulic Power Pack */}
+                            {/* 01 - Hydraulic Cylinders */}
                             <SwiperSlide>
                                 <div className="category-card">
                                     <div className="category-img">
                                         <img
-                                            src="/img/prod-1.png"
-                                            alt="Hydraulic Power Pack"
-                                            loading="lazy"
-                                        />
-                                    </div>
-
-                                    <div className="category-body">
-                                        <h4>Hydraulic Power Pack</h4>
-
-                                        <Link
-                                            to="/hydraulic-power-pack"
-                                            className="category-link"
-                                        >
-                                            Explore Category
-                                            <i className="bi bi-arrow-up-right ms-2"></i>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </SwiperSlide>
-
-                            {/* 02 - Hydraulic Cylinders */}
-                            <SwiperSlide>
-                                <div className="category-card">
-                                    <div className="category-img">
-                                        <img
-                                            src="/img/prod-4.png"
+                                            src="/img/Cylinders/1.png"
                                             alt="Hydraulic Cylinders"
                                             loading="lazy"
                                         />
@@ -374,12 +349,37 @@ const Home = () => {
                                 </div>
                             </SwiperSlide>
 
+                            {/* 02 - Hydraulic Power Pack */}
+                            <SwiperSlide>
+                                <div className="category-card">
+                                    <div className="category-img">
+                                        <img
+                                            src="/img/Power-Pack/1.png"
+                                            alt="Hydraulic Power Pack"
+                                            loading="lazy"
+                                        />
+                                    </div>
+
+                                    <div className="category-body">
+                                        <h4>Hydraulic Power Pack</h4>
+
+                                        <Link
+                                            to="/hydraulic-power-Pack"
+                                            className="category-link"
+                                        >
+                                            Explore Category
+                                            <i className="bi bi-arrow-up-right ms-2"></i>
+                                        </Link>
+                                    </div>
+                                </div>
+                            </SwiperSlide>
+
                             {/* 03 - Hydraulic Press Machine */}
                             <SwiperSlide>
                                 <div className="category-card">
                                     <div className="category-img">
                                         <img
-                                            src="/img/prod-6.png"
+                                            src="/img/Press-Machine/1.png"
                                             alt="Hydraulic Press Machine "
                                             loading="lazy"
                                         />
@@ -399,22 +399,22 @@ const Home = () => {
                                 </div>
                             </SwiperSlide>
 
-                            {/* 04 - Hydraulic Deep Drawing Machine */}
+                            {/* 04 - Rubber Moulding Compression Hydraulic Press Machine */}
                             <SwiperSlide>
                                 <div className="category-card">
                                     <div className="category-img">
                                         <img
-                                            src="/img/prod-7.png"
-                                            alt="Hydraulic Deep Drawing Machine "
+                                            src="/img/Rubber-Moulding-Compression/1.png"
+                                            alt="Rubber Moulding Compression Hydraulic Press Machine "
                                             loading="lazy"
                                         />
                                     </div>
 
                                     <div className="category-body">
-                                        <h4>Hydraulic Deep Drawing Machine </h4>
+                                        <h4>Rubber Moulding Compression Hydraulic Press Machine </h4>
 
                                         <Link
-                                            to="/hydraulic-deep-draw-machine"
+                                            to="/rubber-moulding-compression-hydraulic-press-machine"
                                             className="category-link"
                                         >
                                             Explore Category
@@ -424,22 +424,72 @@ const Home = () => {
                                 </div>
                             </SwiperSlide>
 
-                            {/* 05 - Hydraulic Bailing Press */}
+                            {/* 05 - PET Bottle Hydraulic Press Machine */}
                             <SwiperSlide>
                                 <div className="category-card">
                                     <div className="category-img">
                                         <img
-                                            src="/img/prod-8.png"
-                                            alt="Industrial Hydraulic Bailing Press"
+                                            src="/img/PET-Bottle/1.png"
+                                            alt="Industrial PET Bottle Hydraulic Press Machine"
                                             loading="lazy"
                                         />
                                     </div>
 
                                     <div className="category-body">
-                                        <h4>Hydraulic Bailing Press</h4>
+                                        <h4>PET Bottle Hydraulic Press Machine</h4>
 
                                         <Link
-                                            to="/hydraulic-bailing-press"
+                                            to="/pet-bottle-hydraulic-press-machine"
+                                            className="category-link"
+                                        >
+                                            Explore Category
+                                            <i className="bi bi-arrow-up-right ms-2"></i>
+                                        </Link>
+                                    </div>
+                                </div>
+                            </SwiperSlide>
+
+                            {/* 05 - Vertical Scrap Baling Press Machine */}
+                            <SwiperSlide>
+                                <div className="category-card">
+                                    <div className="category-img">
+                                        <img
+                                            src="/img/Vertical-Scrap-Baling-Press/1.png"
+                                            alt="Industrial Vertical Scrap Baling Press Machine"
+                                            loading="lazy"
+                                        />
+                                    </div>
+
+                                    <div className="category-body">
+                                        <h4>Vertical Scrap Baling Press Machine</h4>
+
+                                        <Link
+                                            to="/vertical-scrap-baling-press-machine"
+                                            className="category-link"
+                                        >
+                                            Explore Category
+                                            <i className="bi bi-arrow-up-right ms-2"></i>
+                                        </Link>
+                                    </div>
+                                </div>
+                            </SwiperSlide>
+
+                            {/* 05 - Travelling Head Clicker Machine */}
+                            <SwiperSlide>
+                                <div className="category-card">
+                                    <div className="category-img">
+                                        <img
+                                            src="/img/Travelling-Head-Clicker/1.png"
+                                            alt="Industrial Travelling Head Clicker Machine"
+                                            loading="lazy"
+                                        />
+                                    </div>
+
+                                    <div className="category-body">
+                                        <h4>Travelling Head Clicker Machine</h4>
+
+                                        <Link
+                                            to="/travelling-head-clicker-machine"
                                             className="category-link"
                                         >
                                             Explore Category
@@ -451,7 +501,7 @@ const Home = () => {
 
                         </Swiper>
 
-                        
+
 
                     </div>
                 </div>
@@ -459,7 +509,7 @@ const Home = () => {
 
             {/* category end */}
 
-       
+
 
             {/* about-sec start */}
 
@@ -476,7 +526,7 @@ const Home = () => {
                                 {/* Main Image */}
                                 <div className="uh-about-main-image" data-aos="zoom-in">
                                     <img
-                                        src="/img/about-1.jpg" 
+                                        src="/img/about-1.jpg"
                                         alt="U-Tech Hydraulic manufacturing facility"
                                         loading="lazy"
                                     />
@@ -495,7 +545,7 @@ const Home = () => {
                                 {/* Overlapping Bottom Image */}
                                 <div className="uh-about-small-image" data-aos="zoom-in">
                                     <img
-                                        src="/img/about-2.png" 
+                                        src="/img/about-2.png"
                                         alt="U-Tech Hydraulic machinery manufacturing process"
                                         loading="lazy"
                                     />
@@ -576,7 +626,7 @@ const Home = () => {
 
                         <div className="uh-why-choose-left">
                             <div className="uh-section-tag">
-                          
+
                                 <span className="sub-heading" data-aos="fade-right">WHY CHOOSE US</span>
                             </div>
 
@@ -678,7 +728,7 @@ const Home = () => {
                             <div className="section-heading mb-0">
 
                                 <span className="sub-heading" data-aos="fade-up">
-                                     &nbsp; OUR PRODUCT RANGE
+                                    &nbsp; OUR PRODUCT RANGE
                                 </span>
 
                                 <h2 className="heading" data-aos="fade-up">
@@ -822,7 +872,7 @@ const Home = () => {
 
                     </Swiper>
 
-                   
+
 
                 </div>
 
@@ -838,7 +888,7 @@ const Home = () => {
                     <div className="uh-manufacturing-header">
 
                         <div className="uh-section-tag">
-                           
+
                             <span className="sub-heading" data-aos="fade-up">
                                 MANUFACTURING
                             </span>
@@ -947,7 +997,7 @@ const Home = () => {
                 </div>
             </section>
 
-  
+
             {/* ================= INDUSTRIES WE SERVE ================= */}
             <section
                 className="home-industries-section py-5"
@@ -961,7 +1011,7 @@ const Home = () => {
 
                         <h2 className="heading" data-aos="fade-up">
                             Industries We Serve
-                          
+
                         </h2>
 
                         <p className="home-industries-intro mx-auto mt-3 mb-0" data-aos="fade-up">
@@ -1052,7 +1102,7 @@ const Home = () => {
                     {/* Global Heading */}
                     <div className="text-center mb-5">
                         <span className="sub-heading" data-aos="fade-up">
-                           Customer Feedback
+                            Customer Feedback
                         </span>
 
                         <h2 className="heading" data-aos="fade-up">

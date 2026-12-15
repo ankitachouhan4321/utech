@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 
 // Replace with U-Tech Hydraulic's actual email address
-const CONTACT_EMAIL = "info.viraladsmedia@gmail.com";
+const CONTACT_EMAIL = "utechhydraulic07@gmail.com";
 
 const initialForm = {
     name: "",

@@ -8,6 +8,13 @@ import About from './pages/About';
 import Contact from './pages/Contact';
 
 import HydraulicCylinders from './pages/HydraulicCylinders';
+import HydraulicPowerPack from './pages/HydraulicPowerPack';
+import HydraulicPressMachine from './pages/HydraulicPressMachine';
+import  RubberMouldingCompressionHydraulicPressMachine from './pages/RubberMouldingCompressionHydraulicPressMachine';
+import PETBottleHydraulicPressMachine from './pages/PETBottleHydraulicPressMachine';
+import VerticalScrapBalingPressMachine from './pages/VerticalScrapBalingPressMachine';
+import TravellingHeadClickerMachine from './pages/TravellingHeadClickerMachine';
+
 import ScrollToHash from './components/ScrollToHash';
 
 
@@ -38,7 +45,12 @@ const App = () => {
         <Route path="/contact" element={<Contact />} />
 
         <Route path="/hydraulic-cylinders" element={<HydraulicCylinders />} />
- 
+        <Route path="/hydraulic-power-Pack" element={<HydraulicPowerPack />} />
+        <Route path="/hydraulic-press-machine" element={<HydraulicPressMachine />} />
+        <Route path="/rubber-moulding-compression-hydraulic-press-machine" element={<RubberMouldingCompressionHydraulicPressMachine />} />
+        <Route path="/pet-bottle-hydraulic-press-machine" element={<PETBottleHydraulicPressMachine />} />
+        <Route path="/vertical-scrap-baling-press-machine" element={<VerticalScrapBalingPressMachine />} />
+        <Route path="/travelling-head-clicker-machine" element={<TravellingHeadClickerMachine />} />
 
       </Routes>
       <Footer/>

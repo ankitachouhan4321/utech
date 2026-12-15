@@ -738,7 +738,7 @@ a.top-header-item:hover {
   padding: 10px 20px;
   font-size: 14px;
   font-weight: 500;
-  border-bottom: 1px solid rgba(128, 128, 128, 0.123);
+  border-bottom: 1px solid rgba(128, 128, 128, 0.336);
   position: relative;
 }
 
@@ -1601,7 +1601,7 @@ a.top-header-item:hover {
 
 .uh-footer-grid {
   display: grid;
-      grid-template-columns: 1.15fr 1.15fr 0.95fr 2fr;
+      grid-template-columns: 1.15fr 1fr 1.95fr 2fr;
   gap: 65px;
 }
 
@@ -1680,7 +1680,7 @@ a.top-header-item:hover {
   font-size: 19px;
   font-weight: 700;
 
-  margin: 0 0 34px;
+  margin: 0 0 24px;
   padding-bottom: 17px;
 }
 
@@ -1704,7 +1704,7 @@ a.top-header-item:hover {
   display: grid;
   /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
   column-gap: 30px;
-  row-gap: 19px;
+  row-gap: 14px;
 }
 
 .uh-footer-links-grid a {
@@ -4034,8 +4034,8 @@ a.top-header-item:hover {
   color: var(--uh-heading);
 
   font-family: "Poppins", sans-serif;
-  font-size: 18px;
-  font-weight: 700;
+  font-size: 16px;
+  font-weight: 600;
   line-height: 1.4;
 
   margin-bottom: 16px;

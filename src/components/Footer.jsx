@@ -177,24 +177,32 @@ const Footer = () => {
 
                 <div className="uh-footer-links-grid">
 
-                  <Link to="/hydraulic-power-pack">
-                    Hydraulic Power Pack
-                  </Link>
-
                   <Link to="/hydraulic-cylinders">
                     Hydraulic Cylinders
+                  </Link>
+
+                  <Link to="/hydraulic-power-Pack">
+                    Hydraulic Power Pack
                   </Link>
 
                   <Link to="/hydraulic-press-machine">
                     Hydraulic Press Machine
                   </Link>
 
-                  <Link to="/hydraulic-deep-draw-machine">
-                    Hydraulic Deep Draw Machine
+                  <Link to="/rubber-moulding-compression-hydraulic-press-machine">
+                    Rubber Moulding Compression Hydraulic Press Machine
                   </Link>
 
-                  <Link to="/hydraulic-bailing-press">
-                    Hydraulic Bailing Press
+                  <Link to="/pet-bottle-hydraulic-press-machine">
+                    PET Bottle Hydraulic Press Machine
+                  </Link>
+
+                  <Link to="/vertical-scrap-baling-press-machine">
+                    Vertical Scrap Baling Press Machine
+                  </Link>
+
+                  <Link to="/travelling-head-clicker-machine">
+                    Travelling Head Clicker Machine
                   </Link>
 
 
