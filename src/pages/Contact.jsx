@@ -27,6 +27,11 @@ const Contact = () => {
                                     <span>+91 98999 30108</span>
                                 </p>
                             </a>
+                            <a href="tel:+919711505134">
+                                <p className="mb-0">
+                                    <span>+91 97115 05134</span>
+                                </p>
+                            </a>
                         </div>
 
                         {/* Email */}

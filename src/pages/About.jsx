@@ -37,7 +37,7 @@ const About = () => {
                 {/* Main Image */}
                 <div className="uh-about-main-image" data-aos="zoom-in">
                   <img
-                    src="/img/about-1.jpg"
+                    src="/img/about-1.png"
                     alt="U-Tech Hydraulic manufacturing facility"
                     loading="lazy"
                   />
